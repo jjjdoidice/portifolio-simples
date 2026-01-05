@@ -1,0 +1,104 @@
+body {
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat; 
+    margin: 0;
+    padding: 0;
+}
+
+
+.estrutura {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    background-color: #66b4d9;
+    height: 60px;
+    display: flex;
+}
+
+.header ul {
+    list-style: none;
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+}
+
+.header ul li {
+    line-height: 60px;
+    margin-right: 5;
+}
+
+.header ul li a {
+    padding: 5px 10px;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: deeppink;
+}
+
+.header ul li a:hover {
+    color: cyan;
+}
+
+.imagem {
+    display: flex;
+     justify-content: center; 
+     align-items: center;
+}
+
+.area_formulario {
+    width: 500px;
+    height: 300px;
+    background-color: #66b4d9;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid deeppink;
+}
+
+#formulario {
+    display: flex;
+    flex-direction: column;
+
+}
+
+#formulario div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+#formulario button {
+    height: 35px;
+    margin-top: 5px;
+}
+
+#formulario input {
+    height: 30px;
+    border-radius: 10px;
+    border: 1px solid #cdcdcd;
+}
+
+.botaosalvar {
+    background-color: deeppink;
+    color: black;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+.botaolimpar {
+    background-color: deeppink;
+    color: black;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+.area_formulario {
+    text-align: center;
+}
+
+/*footer*/
+footer {
+    display: flex;
+}
